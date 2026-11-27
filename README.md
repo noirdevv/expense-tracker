@@ -7,7 +7,7 @@
 Catatan: timestamp disimpan sebagai UTC `timestamptz` dan selalu ditampilkan dalam zona waktu Asia/Jakarta; nominal berupa Rupiah bulat.
 
 ## Akses Admin
-Klik tombol **Masuk Admin** di kanan atas, lalu masukkan password admin. Setelah masuk, tombol edit dan hapus transaksi akan muncul. Password admin diatur pada konstanta `ADMIN_PASSWORD` di `src/App.jsx`.
+Klik tombol **Masuk Admin** di kanan atas, lalu masukkan password admin. Setelah masuk, tombol edit dan hapus transaksi akan muncul.
 
 Pembatasan admin ini hanya berlaku di tampilan aplikasi (client-side). Untuk keamanan penuh, gunakan Supabase Auth dan atur Row Level Security.
 
